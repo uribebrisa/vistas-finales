@@ -1,0 +1,141 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    z-index: 101;
+}
+.encabezado {
+    position: fixed;
+    font-family: Arial;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background-color: #d81010;
+    padding: 0px;
+    text-align: center;
+    z-index: 1000;
+}
+
+header{
+    display: flex;
+    height: 129px;
+    background-color: rgb(212,210,210);
+    justify-content: space-between;
+}
+
+.logo{
+    display: flex;
+    align-items: center;
+  }
+
+.logo img{
+    z-index: 102;
+    height: 130px;
+}
+.logo h2{
+    padding-left: 15px;
+}
+
+
+body{
+    margin: 0%;
+    display: flex;
+    flex-direction:column;
+    align-items: center;
+    font-family: Arial;
+    background-color: rgb(212, 210, 210);
+    color: white
+}
+
+.caja{
+    align-items: center;
+    margin-top: 190px;
+}
+
+form {
+    font-family: Arial;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    width: 450px;
+    background-color: #d81010;
+    padding: 50px;
+    box-shadow: 0 0 20px rgb(26, 25, 25);
+    gap: 10px;
+}
+
+.formulario h2 {
+    margin-bottom: 40px;
+}
+button{
+    margin-top: 10px;
+    padding: 15px;
+    border: none;
+    border-radius: 25px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+input{
+    color: rgb(18, 18, 19);
+    background-color: rgb(252, 252, 248);
+    padding: 17px 20px;
+    margin-bottom: 20px;
+    border: 0px;
+    border-radius: 25px;
+    font-size: 16px;
+}
+.botons {
+    background-color: rgb(255, 255, 255);
+    color: rgb(13, 13, 13);
+    text-transform: uppercase;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.botons:hover {
+    background-color: rgba(0, 0, 0, 0.868);
+    color: white;
+}
+
+#curso{
+    padding: 10px;
+    border-radius: 40px;
+    margin-bottom: 20px;
+}
+
+.pie {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  padding: 30px 20px;
+  background: #d81010;
+  color: white;
+  text-align: center;
+  height: var(--footer-height);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  font-size: 16px;
+  z-index: 1000;
+  box-shadow: 0 -2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.pie .face a {
+    text-decoration: none;
+    color: white;
+    transition: all 1.5s ease;
+}
+
+.pie .telefono{
+    padding-top: 20px;
+}
+
+.face a:hover{
+    text-decoration: underline;
+    color: rgb(254, 255, 255);
+    transform: translateX(10px);
+}

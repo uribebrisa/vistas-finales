@@ -1,0 +1,163 @@
+:root {
+  --header-height: 130px;
+  --footer-height: 120px;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  font-family: Arial, sans-serif;
+  color: black;
+  background-color: #f5f5f5;
+}
+
+.encabezado {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background-color: #d81010;
+  padding: 0;
+  z-index: 1000;
+  color: white;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+}
+
+.logo img {
+  height: 130px;
+}
+
+.logo h2 {
+  padding-left: 15px;
+}
+
+.selectAlumnado {
+  margin-top: calc(var(--header-height) + 30px);
+  margin-bottom: 20px;
+}
+
+.container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 16px;
+  padding-bottom: calc(var(--footer-height) + 30px);
+}
+
+.container table {
+  width: 100%;
+  margin: 3rem 0;
+  border-collapse: collapse;
+  background: #fff;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12)
+}
+
+table th,
+table td {
+  padding: 10px;
+  border: 1px solid #ddd;
+  text-align: left
+}
+
+table th {
+  background: #f2f2f2;
+  font-weight: 700
+}
+
+input[type="text"] {
+  width: 100%;
+  padding: 6px 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  margin-top: 1rem;
+}
+
+.guardar-wrapper {
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+.guardar-wrapper button {
+  background: linear-gradient(135deg, #d81010 0%, #a00c0c 100%);
+  color: white;
+  padding: 15px 50px;
+  border: none;
+  border-radius: 25px;
+  font-size: 16px;
+  font-weight: 700;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(216, 16, 16, 0.3);
+  letter-spacing: 1px;
+}
+
+.guardar-wrapper button:hover {
+  background: linear-gradient(135deg, #1a1a1a 0%, #000000 100%);
+  transform: translateY(-3px);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.4);
+}
+
+.pie {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  padding: 40px 18px;
+  background: #e72727;
+  color: white;
+  text-align: center;
+  height: var(--footer-height);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  font-size: 20px;
+  z-index: 1000;
+}
+
+.pie a {
+  color: white;
+  text-decoration: none;
+  transition: all 1.5s ease
+}
+
+.pie a:hover {
+  text-decoration: underline;
+  color: #fff;
+  transform: translateX(10px);
+}
+
+.pie .telefono {
+  padding-top: 20px
+}
+
+@media (max-width: 800px) {
+  :root {
+    --header-height: 100px;
+  }
+
+  .logo img {
+    height: 80px;
+  }
+
+  .selectAlumnado {
+    margin-top: calc(var(--header-height) + 20px);
+  }
+
+  .container {
+    padding: 0 10px;
+    padding-bottom: calc(var(--footer-height) + 20px);
+  }
+}

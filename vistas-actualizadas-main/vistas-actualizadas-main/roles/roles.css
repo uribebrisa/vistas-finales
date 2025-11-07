@@ -1,0 +1,109 @@
+
+.encabezado {
+  position: fixed;
+  font-family: Arial;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background-color: #d81010;
+  padding: 0px;
+  text-align: center;
+  z-index: 1000;
+}
+
+a{
+  text-decoration: none;
+  color: black;
+  
+}
+
+header{
+    display: flex;
+    height: 130px;
+    background-color: rgb(161, 24, 24);
+    justify-content: space-between;
+    align-items: center;
+    padding: 40px;
+     }
+
+  
+.logo{
+    display: flex;
+    align-items: center;
+  }
+
+.logo img{
+    z-index: 102;
+    height: 130px;
+}
+
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body{
+  min-height: 75vh;
+  display: flex;
+  margin: 0%;
+  padding: auto;
+  font-family: Arial;
+  align-items: center;
+  display: block;
+  background-color: rgb(212, 210, 210);
+} 
+
+.imagen{
+  margin-top: 10%;
+  margin-left: 20px;
+  padding: 0%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+}
+ nav a{
+  font-weight: 600;
+  padding-right: 50px;
+
+
+ }
+  nav a:hover{
+    color: rgb(248, 245, 245);
+
+ 
+  }
+
+footer {
+width: 100%;
+padding: 24px 0px;
+background-color: #e72727;
+text-align: center;
+font-size: 20px;
+
+
+}
+
+
+footer .face a {
+  text-decoration: none;
+  color: #000;
+  transition: all 1.5s ease;
+  
+}
+
+footer .telefono{
+  padding-top: 20px;
+}
+
+footer .face a:hover{
+  text-decoration: underline;
+  color: rgb(254, 255, 255);
+  transform: translateX(10px);
+  
+}
+.pie{
+  margin-top: 8%;
+ 
+}

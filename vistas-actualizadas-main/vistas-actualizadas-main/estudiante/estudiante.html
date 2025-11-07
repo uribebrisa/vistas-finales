@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Boletín</title>
+  <link rel="stylesheet" href="estudiante.css">
+</head>
+
+<body>
+  <header class="encabezado">
+    <div class="logo">
+      <img src="logo.png">
+      <h2>ESTUDIANTE</h2>
+    </div>
+  </header>
+
+  <div class="container">
+    <!-- Bloque informativo arriba -->
+    <div class="boletin-info">
+      <h3 class="colegio">Colegio Provincial Dr. Ernesto Guevara</h3>
+      <p id="nombreAlumno" class="alumno">Alumno/a: Cargando...</p>
+      <div class="fila-datos">
+        <span class="curso">Curso: 7mo</span>
+        <span class="anio">Año: 2025</span>
+      </div>
+      <hr class="separador">
+    </div>
+
+    <table border="1" cellpadding="5" cellspacing="0">
+      <thead>
+        <tr>
+          <th rowspan="2">MATERIAS</th>
+          <th colspan="3">1° CUATRIMESTRE</th>
+          <th colspan="3">2° CUATRIMESTRE</th>
+        </tr>
+        <tr>
+          <th>1°INFORME</th>
+          <th>2°INFORME</th>
+          <th>NOTA</th>
+          <th>1°INFORME</th>
+          <th>2°INFORME</th>
+          <th>NOTA</th>
+        </tr>
+      </thead>
+      <tbody id="tablaNotas">
+        <!-- JS generará las filas aquí -->
+      </tbody>
+    </table>
+  </div>
+
+  <footer class="pie">
+    <p class="face"><a href="https://www.facebook.com/colegioguevara" target="_blank">Facebook: Colegio Guevara</a></p>
+    <p class="telefono">Teléfono: 02964 30-0532</p>
+  </footer>
+
+  <script src="estudiante.js"></script>
+</body>
+
+</html>

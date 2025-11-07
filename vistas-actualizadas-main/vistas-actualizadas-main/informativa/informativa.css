@@ -1,0 +1,129 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  text-align: center;
+  font-family: Arial;
+  padding: auto;
+  background-color: rgb(212, 210, 210);
+  color: #000;
+}
+
+
+.encabezado {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background-color: #d81010;
+  text-align: center;
+  z-index: 1000;
+  padding: 0px;
+}
+.logo h2{
+  padding-left: 15px;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 130px;
+  background-color: rgb(161, 24, 24);
+  padding: 0%;
+}
+
+
+.logo {
+  display: flex;
+  align-items: center;
+}
+
+.logo img {
+  height: 130px;
+  z-index: 102;
+}
+
+
+nav a {
+  text-decoration: none;
+  color: black;
+  font-weight: bold;
+  padding-right: 50px;
+}
+
+nav a:hover {
+  color: rgb(248, 245, 245);
+}
+
+
+.imagen-bajada {
+  display: block;
+  margin-top: 140px;
+  margin-left: auto;
+  margin-right: auto;
+  width: 500px;
+}
+
+
+.seccion {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  background-color: rgb(212, 210, 210);
+  padding: 100px;
+  gap: 0px;
+}
+
+.seccion img {
+  height: px;
+  max-width: 50%;
+}
+
+.texto-lateral {
+  max-width: 450px;
+  font-size: 19px;
+  text-align: justify;
+}
+
+.texto-lateral .titulo{
+  text-align: center;
+  padding-bottom: 10px;
+}
+
+
+footer {
+width: 100%;
+padding: 30px 0px;
+background-color: #e72727;
+text-align: center;
+font-size: 20px;
+
+}
+
+
+footer .face a {
+  text-decoration: none;
+  color: #000;
+  transition: all 1.5s ease;
+  
+}
+
+footer .telefono{
+  padding-top: 20px;
+}
+
+footer .face a:hover{
+  text-decoration: underline;
+  color: rgb(254, 255, 255);
+  transform: translateX(10px);
+  
+}

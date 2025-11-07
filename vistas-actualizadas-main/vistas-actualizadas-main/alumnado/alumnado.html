@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="alumnado.css">
+  <title>Área alumnado</title>
+</head>
+<body>
+  <div class="container">
+    <header class="encabezado">
+      <div class="logo">
+        <img src="logo.png" alt="Logo institucional">
+        <h2 class="area de alumando">DEPARTAMENTO DE ALUMNADO</h2>
+      </div>
+    </header>
+
+    <div class="selectAlumnado">
+      <form id="formNotas">
+        <label for="alumnoSelect">Seleccionar alumno:</label>
+        <select id="alumnoSelect">
+          <option value="">Cargando alumnos...</option>
+        </select>
+
+        <label for="busquedaUsuario"></label>
+        <input type="text" id="busquedaUsuario" placeholder="Apellido o DNI">
+        <ul id="resultadosUsuario"></ul>
+      </div>
+
+      <table border="1" cellpadding="5" cellspacing="0">
+        <thead>
+          <tr>
+            <th>MATERIAS</th>
+            <th>1°INFORME</th>
+            <th>2°INFORME</th>
+            <th>NOTA</th>
+            <th>1°INFORME</th>
+            <th>2°INFORME</th>
+            <th>NOTA</th>
+          </tr>
+        </thead>
+        <tbody id="tbodyNotas">
+          <!-- Las filas se generarán dinámicamente -->
+        </tbody>
+      </table>
+
+      <div class="guardar-wrapper">
+        <button type="submit">Guardar notas</button>
+      </div>
+    </form>
+
+    <footer class="pie">
+      <p class="face"><a href="https://www.facebook.com/colegioguevara" target="_blank">Facebook: Colegio Guevara</a></p>
+      <p class="telefono">Teléfono: 02964 30-0532</p>
+    </footer>
+  </div>
+<script src="alumnado.js"></script>
+</body>
+</html>
